@@ -1,6 +1,7 @@
 # Dev files
 .compare/
 .vscode/
+.workspace/
 AGENTS.LOCAL.md
 
 # Temporary files
